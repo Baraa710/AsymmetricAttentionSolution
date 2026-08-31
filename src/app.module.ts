@@ -1,9 +1,9 @@
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { AppController } from './app.controller.js';
+import { AppService } from './app.service.js';
 
-import { AuthModule } from '@thallesp/nestjs-better-auth';
-import { auth } from "./lib/auth";  // Your Better Auth instance
+import { AuthModule } from '@thallesp/nestjs-better-auth'  
+import { auth } from "./lib/auth.js";  // Your Better Auth instance
 @Module({
   imports: [
     AuthModule.forRoot({ auth })
